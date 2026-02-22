@@ -1,0 +1,7 @@
+name: oft
+parameters:
+  task_type: CAUSAL_LM
+  oft_block_size: 32
+  module_dropout: 0.05
+  target_modules: all-linear
+  use_cayley_neumann: true

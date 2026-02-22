@@ -1,0 +1,3 @@
+name: qwen
+parameters:
+  path: Qwen/Qwen2.5-3B

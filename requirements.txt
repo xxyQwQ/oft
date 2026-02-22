@@ -1,0 +1,9 @@
+trl
+peft
+vllm
+torch
+wandb
+nvitop
+datasets
+hydra-core
+transformers

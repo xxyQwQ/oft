@@ -1,0 +1,29 @@
+defaults:
+  - model: qwen
+  - dataset: kodcode
+  - method: lora
+  - _self_
+
+exp_name: train-lora
+save_path: ./saves/${exp_name}
+
+wandb:
+  api_key: null
+  mode: null
+  entity: null
+  project: exploring-oft
+  name: ${exp_name}
+  dir: ${save_path}
+
+trainer:
+  num_epochs: 1
+  batch_size: 1
+  grad_accum: 32
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  output_dir: ${save_path}/trainer
+
+hydra:
+  run:
+    dir: ${save_path}/hydra
+  output_subdir: null

@@ -1,0 +1,5 @@
+name: kodcode
+parameters:
+  path: KodCode/KodCode-V1-SFT-4o
+  split: train
+  num_samples: 10000

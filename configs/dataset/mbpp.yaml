@@ -1,0 +1,4 @@
+name: mbpp
+parameters:
+  path: google-research-datasets/mbpp
+  split: test

@@ -1,0 +1,16 @@
+defaults:
+  - dataset: humaneval
+  - _self_
+
+exp_name: evaluate-llama
+save_path: ./saves/${exp_name}
+
+evaluator:
+  model_path: null
+  temperature: 0.0
+  max_tokens: 4096
+
+hydra:
+  run:
+    dir: ${save_path}/hydra
+  output_subdir: null

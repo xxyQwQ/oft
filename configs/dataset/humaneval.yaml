@@ -1,0 +1,4 @@
+name: humaneval
+parameters:
+  path: openai/openai_humaneval
+  split: test
