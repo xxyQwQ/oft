@@ -1,4 +1,7 @@
-# Orthogonal Finetuning for Large Language Models
+<h1 align="center">Orthogonal Finetuning for Large Language Models</h1>
+<p align="center">Homework of AIST5030 Generative Artificial Intelligence, Spring 2026, CUHK</p>
+
+![teaser](assets/teaser.png)
 
 ## ⚙️ Installation
 
